@@ -54,3 +54,13 @@ behavior/berd_features_*.csv
 # Live inference outputs
 behavior/live_behavior_features.json
 speech/live_speech_emotion.json
+
+# Include behaviour model files using Git LFS
+!behavior/Models/
+!behavior/Models/openpose/
+!behavior/Models/openpose/*.caffemodel
+!behavior/Models/pth/
+!behavior/Models/pth/*.pth
+
+# Generated fusion output
+face_speech_fusion.json
