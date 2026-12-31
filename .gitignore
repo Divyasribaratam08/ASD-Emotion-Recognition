@@ -64,3 +64,6 @@ speech/live_speech_emotion.json
 
 # Generated fusion output
 face_speech_fusion.json
+
+# Local live multimodal predictions
+multimodal_fusion.json
